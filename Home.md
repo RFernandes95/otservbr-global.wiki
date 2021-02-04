@@ -6,4 +6,4 @@
 
 -> Apply DNS to Ip;
 
--> Ir sacando os updates do repo principal;
+-> Ir sacando os updates do repo principal (usar o syncme)
