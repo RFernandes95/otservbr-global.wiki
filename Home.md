@@ -11,3 +11,5 @@
 -> Ver action levers para bosses (https://otland.net/threads/help-action-and-movements-for-boss-room-tfs-1-x.272111/)
 
 -> trocar pw db
+
+-> Desbloquear t3 imbue
