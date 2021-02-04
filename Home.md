@@ -5,3 +5,5 @@
 -> Apply DNS to Ip;
 
 -> Ir sacando os updates do repo principal (usar o syncme)
+
+-> Ver formula da share exp
