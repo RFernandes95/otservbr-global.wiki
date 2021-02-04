@@ -7,3 +7,5 @@
 -> Ir sacando os updates do repo principal (usar o syncme)
 
 -> Ver formula da share exp
+
+-> Ver action levers para bosses (https://otland.net/threads/help-action-and-movements-for-boss-room-tfs-1-x.272111/)
