@@ -1,5 +1,7 @@
 # To-Do List:
 
+-> Arranjar o Site;
+
 -> Fix Store Images (there is an existing tutorial);
 
 -> Apply DNS to Ip;
