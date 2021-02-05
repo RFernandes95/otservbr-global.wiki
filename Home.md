@@ -16,8 +16,6 @@
 
 -> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
 
--> Corrigir bug dos trainers
-
 -> Editar o Archery (npc da event room)
 
 -> Fazer Npc que vende imbue items
