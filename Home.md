@@ -13,3 +13,5 @@
 -> trocar pw db
 
 -> Desbloquear t3 imbue
+
+-> Add Monsters and Boss to Bounac
