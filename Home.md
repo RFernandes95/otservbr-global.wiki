@@ -29,3 +29,5 @@
 -> Ver deepling e bosses dos deeplings
 
 -> Ver Warzones 
+
+-> Ver bosses das tasks
