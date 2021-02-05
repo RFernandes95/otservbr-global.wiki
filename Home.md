@@ -21,3 +21,5 @@
 -> Djins(Nah'Bob, Yaman, Alesar, Haroun) tirar quest para poder vender items
 
 -> Fazer Npc que vende imbue items
+
+-> Exercise weapons (nerfar? aumentar o preço?)
