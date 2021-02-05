@@ -18,4 +18,4 @@
 
 -> Corrigir bug dos trainers
 
--> Rashid e Djins tirar quest para poder vender items
+-> Djins(Nah'Bob, Yaman, Alesar, Haroun) tirar quest para poder vender items
