@@ -15,3 +15,5 @@
 -> Desbloquear t3 imbue e ignorar tomes
 
 -> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
+
+-> Corrigir bug dos trainers
