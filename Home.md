@@ -27,3 +27,5 @@
 -> Summons tão com muito damage também (ver)
 
 -> Ver deepling e bosses dos deeplings
+
+-> Ver Warzones 
