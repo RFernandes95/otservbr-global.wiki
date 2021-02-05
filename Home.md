@@ -18,7 +18,7 @@
 
 -> Corrigir bug dos trainers
 
--> Mover o Archery para thais
+-> Editar o Archery (npc da event room)
 
 -> Fazer Npc que vende imbue items
 
