@@ -23,3 +23,7 @@
 -> Fazer Npc que vende imbue items
 
 -> Exercise weapons (nerfar? aumentar o preço?)
+
+-> Voltar a ver spells dos Eks (nerfar exori e exori gran ico)
+
+-> Summons tão com muito damage também (ver)
