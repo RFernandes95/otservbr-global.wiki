@@ -13,5 +13,3 @@
 -> trocar pw db
 
 -> Desbloquear t3 imbue
-
--> Buff exori/exori gran/exori min. Nerf gran ico
