@@ -27,3 +27,5 @@
 -> Voltar a ver spells dos Eks (nerfar exori e exori gran ico)
 
 -> Summons tão com muito damage também (ver)
+
+-> Ver deepling e bosses dos deeplings
