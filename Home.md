@@ -18,7 +18,7 @@
 
 -> Corrigir bug dos trainers
 
--> Djins(Nah'Bob, Yaman, Alesar, Haroun) tirar quest para poder vender items
+-> Mover o Archery para thais
 
 -> Fazer Npc que vende imbue items
 
