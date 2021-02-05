@@ -17,3 +17,5 @@
 -> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
 
 -> Corrigir bug dos trainers
+
+-> Rashid e Djins tirar quest para poder vender items
