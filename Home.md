@@ -14,4 +14,4 @@
 
 -> Desbloquear t3 imbue
 
--> Add Monsters and Boss to Bounac
+-> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
