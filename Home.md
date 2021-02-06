@@ -6,7 +6,7 @@
 
 -> Apply DNS to Ip;
 
--> Ir sacando os updates do repo principal (usar o syncme)
+-> Ir sacando os updates do repo principal (usar o syncme ou https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)
 
 -> Ver formula da share exp
 
