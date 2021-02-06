@@ -32,3 +32,5 @@
 -> Ver Warzones 
 
 -> Ver bosses das tasks
+
+-> Oramond sewers tp's
