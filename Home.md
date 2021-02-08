@@ -27,3 +27,5 @@
 -> Ver Warzones 
 
 -> Oramond sewers tp's
+
+-> Modificar Mana/Hp Regen
