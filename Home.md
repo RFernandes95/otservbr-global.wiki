@@ -2,7 +2,8 @@
 
 -> Arranjar o Site:
  -> Dar fix na cena de enviar email;
- -> Adicionar donation/shop (https://forums.otserv.com.br/index.php?/forums/topic/168526-paypal-gesior-didnt-give-premium_points/);
+
+-> Configurar Donation/shop (https://forums.otserv.com.br/index.php?/forums/topic/168526-paypal-gesior-didnt-give-premium_points/);
 
 -> Fix Store Images (https://forums.otserv.com.br/index.php?/forums/topic/169049-problema-com-imagens-da-loja/);
 
