@@ -1,6 +1,8 @@
 # To-Do List:
 
--> Arranjar o Site;
+-> Arranjar o Site:
+ -> Dar fix na cena de enviar email;
+ -> Adicionar donation/shop;
 
 -> Fix Store Images (there is an existing tutorial);
 
