@@ -4,7 +4,7 @@
  -> Dar fix na cena de enviar email;
  -> Adicionar donation/shop;
 
--> Fix Store Images (there is an existing tutorial);
+-> Fix Store Images (https://forums.otserv.com.br/index.php?/forums/topic/169049-problema-com-imagens-da-loja/);
 
 -> Apply DNS to Ip;
 
