@@ -26,8 +26,6 @@
 
 -> Ver Warzones 
 
--> Oramond sewers tp's
-
 -> Modificar Mana/Hp Regen
 
 -> Alterar items que os hirelings compram (Não dá para trocar outfit do hireling)
