@@ -31,3 +31,5 @@
 -> Alterar items que os hirelings compram
 
 -> Não dá para trocar outfit do hireling (Remover da store)
+
+-> https://forums.otserv.com.br/index.php?/forums/topic/169657-otservbr-globalgesioraacmyaac-configurando-personagem-inicial/
