@@ -20,8 +20,6 @@
 
 -> Fazer Npc que vende imbue items
 
--> Exercise weapons (nerfar? aumentar o preço?)
-
 -> Ver deepling e bosses dos deeplings
 
 -> Ver Warzones 
