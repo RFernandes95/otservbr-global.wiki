@@ -26,4 +26,6 @@
 
 -> Modificar Mana/Hp Regen
 
--> Alterar items que os hirelings compram (Não dá para trocar outfit do hireling)
+-> Alterar items que os hirelings compram
+
+-> Não dá para trocar outfit do hireling (Remover da store)
