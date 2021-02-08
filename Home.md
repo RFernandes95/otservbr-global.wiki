@@ -6,7 +6,6 @@
 
 -> Apply DNS to Ip;
 
--> Ir sacando os updates do repo principal (usar o syncme ou https://stackoverflow.com/questions/7244321/how-do-i-update-a-github-forked-repository)
 
 -> Ver formula da share exp
 
@@ -15,8 +14,6 @@
 
 -> trocar user/pw db
 
--> Desbloquear t3 imbue e ignorar tomes
-
 -> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
 
 -> Editar o Archery (npc da event room)
@@ -24,8 +21,6 @@
 -> Fazer Npc que vende imbue items
 
 -> Exercise weapons (nerfar? aumentar o preço?)
-
--> Summons tão com muito damage também (ver)
 
 -> Ver deepling e bosses dos deeplings
 
