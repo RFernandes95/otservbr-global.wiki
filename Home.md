@@ -1,6 +1,8 @@
 # To-Do List:
 
 -> Arranjar o Site (config.php):
+ -> Mostrar player outfits e items. (https://otland.net/threads/unpack-items-outfits-from-any-client-to-png-with-otclient.231045/)
+
 
 -> Configurar Donation/shop (testar fluxo paypal) (https://forums.otserv.com.br/index.php?/forums/topic/168526-paypal-gesior-didnt-give-premium_points/);
 
