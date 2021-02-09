@@ -15,6 +15,8 @@
 
 -> Editar o Archery (npc da event room)
 
+-> Editar caminho da Poi e checkar a Seal dos burocrats
+
 -> Fazer Npc que vende imbue items
 
 -> Ver deepling e bosses dos deeplings
