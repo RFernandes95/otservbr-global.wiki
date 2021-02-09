@@ -8,9 +8,6 @@
 
 -> Apply DNS to Ip;
 
-
--> Ver formula da share exp
-
 -> Ver action levers para bosses (Forgotten Knowledge bosses) (https://otland.net/threads/help-action-and-movements-for-boss-room-tfs-1-x.272111/)
 (Ver Script da Leiden, Oberon, etc)
 
