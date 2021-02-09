@@ -4,8 +4,6 @@
 
 -> Configurar Donation/shop (testar fluxo paypal) (https://forums.otserv.com.br/index.php?/forums/topic/168526-paypal-gesior-didnt-give-premium_points/);
 
--> Fix Store Images (https://forums.otserv.com.br/index.php?/forums/topic/169049-problema-com-imagens-da-loja/);
-
 -> Apply DNS to Ip;
 
 -> Ver action levers para bosses (Forgotten Knowledge bosses) (https://otland.net/threads/help-action-and-movements-for-boss-room-tfs-1-x.272111/)
