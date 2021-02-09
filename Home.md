@@ -1,7 +1,6 @@
 # To-Do List:
 
 -> Arranjar o Site (config.php):
- -> Dar fix na cena de enviar email;
 
 -> Configurar Donation/shop (https://forums.otserv.com.br/index.php?/forums/topic/168526-paypal-gesior-didnt-give-premium_points/);
 
