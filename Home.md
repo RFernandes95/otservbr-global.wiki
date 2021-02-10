@@ -29,10 +29,10 @@
 
 -> Não dá para trocar outfit do hireling (Remover da store)
 
--> Configurar items da store/preços
+-> Configurar items da store/preços (falta adicionar umas boots donate)
 
 -> https://forums.otserv.com.br/index.php?/forums/topic/169657-otservbr-globalgesioraacmyaac-configurando-personagem-inicial/
 
-->https://forums.otserv.com.br/index.php?/forums/topic/168479-posi%C3%A7%C3%A3o-dos-characters-e-itens-iniciais/
+-> https://forums.otserv.com.br/index.php?/forums/topic/168479-posi%C3%A7%C3%A3o-dos-characters-e-itens-iniciais/
 
 -> Por spears infinitas
