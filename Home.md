@@ -13,8 +13,6 @@
 
 -> Add Monsters and Boss to Bounac (https://github.com/opentibiabr/otservbr-global/issues/2216)
 
--> Editar o Archery (npc da event room)
-
 -> Fazer Npc que vende imbue items (https://tibiaking.com/forums/topic/99758-npc-imbuiment-item-seller/)
 
 -> Ver deepling e bosses dos deeplings
