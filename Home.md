@@ -35,6 +35,4 @@
 
 ->https://forums.otserv.com.br/index.php?/forums/topic/168479-posi%C3%A7%C3%A3o-dos-characters-e-itens-iniciais/
 
--> Fazer Lasting exercise weapon infinita
-
 -> Por spears infinitas
